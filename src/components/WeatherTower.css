@@ -236,3 +236,8 @@
   animation: acid-rain-fall 0.7s linear infinite;
   pointer-events: none;
 }
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
